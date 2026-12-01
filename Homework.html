@@ -1,0 +1,52 @@
+<!-- First Name -->
+<div class="form-group">
+  <label for="firstName">First Name *</label>
+  <input type="text" id="firstName" name="firstName" minlength="4" maxlength="10" required placeholder="4 - 10 characters">
+  <div class="error-msg" id="firstNameError">First Name must be between 4 and 10 characters.</div>
+</div>
+
+<!-- Last Name -->
+<div class="form-group">
+  <label for="lastName">Last Name *</label>
+  <input type="text" id="lastName" name="lastName" minlength="4" maxlength="10" required placeholder="4 - 10 characters">
+  <div class="error-msg" id="lastNameError">Last Name must be between 4 and 10 characters.</div>
+</div>
+
+<!-- Nick Name -->
+<div class="form-group">
+  <label for="nickName">Nick Name</label>
+  <input type="text" id="nickName" name="nickName" placeholder="Enter nick name">
+</div>
+
+<!-- Gender (Select only allowed values) -->
+<div class="form-group">
+  <label for="gender">Gender *</label>
+  <select id="gender" name="gender" required>
+    <option value="">-- Select Gender --</option>
+    <option value="Male">Male</option>
+    <option value="Female">Female</option>
+    <option value="Other">Other</option>
+  </select>
+  <div class="error-msg" id="genderError">Please select a valid gender option.</div>
+</div>
+
+<!-- Email -->
+<div class="form-group">
+  <label for="email">Email *</label>
+  <input type="email" id="email" name="email" required placeholder="example@domain.com">
+  <div class="error-msg" id="emailError">Please enter a valid email address.</div>
+</div>
+
+<!-- Subjects -->
+<div class="form-group">
+  <label>Subjects</label>
+  <div class="checkbox-group">
+    <label><input type="checkbox" name="subjects" value="Mathematics"> Mathematics</label>
+    <label><input type="checkbox" name="subjects" value="Science"> Science</label>
+    <label><input type="checkbox" name="subjects" value="Computer Science"> Computer Science</label>
+    <label><input type="checkbox" name="subjects" value="English"> English</label>
+  </div>
+</div>
+
+<button type="submit">Register</button>
+<div class="success-msg" id="successMsg">Registration Successful!</div>
